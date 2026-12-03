@@ -37,7 +37,7 @@
   },
   "plugins": {
     "updater": {
-      "pubkey": "REPLACE_WITH_YOUR_UPDATER_PUBLIC_KEY",
+      "pubkey": "dW50cnVzdGVkIGNvbW1lbnQ6IG1pbmlzaWduIHB1YmxpYyBrZXk6IEQyREQ4RjU2QzUwRTAwNEMKUldSTUFBN0ZWby9kMHNNUUQ0aFdjT3VXZEs0d2NQeFZPNzM3a1BXWDJxMVNtV2tENk9GMFJyTTEK",
       "endpoints": [
         "https://github.com/ASwitchCase/DCIMT/releases/latest/download/latest.json"
       ],
