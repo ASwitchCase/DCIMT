@@ -1,0 +1,17 @@
+Application,Notes,"Severity- Low -L, Med-M, High-H",Ellucian Version,Status,SHU Pipeline Version,SharePoint sub pipeline,SP Version,SFTP PWD,SFTP KEY
+Acme Payroll Load,need API key,H,,SHU Testing/Issue,,,,,
+Globex Benefits,missing data and second line record,M,,missing recon file,,,,,
+Initech-COURSES-EXTR,no issues,no issues,,no issues,0.0.1,example-sharepoint-sftp-subpipeline,3,Y,
+Initech-TERMS-EXTR,no issues,No Issues,,no issues,0.0.1,example-sharepoint-sftp-subpipeline,3,Y,
+Umbrella Library,data format - columns differ,M,,Waiting on Elucian update, ,,,,
+Hooli Enroll Extract,Trailer record missing,L,,Waiting on Elucian update,,,,,
+Stark Retirement,data format ,L,5.0.0,no issues,1.0.1-EX-STARK-SP-SFTP,example-sharepoint-sftp-subpipeline,3,Y,
+Wayne Dental,data format,M,,no issues,1.0.2,example-sharepoint-sftp-key-subpipeline,5,,Y
+Wonka Survey (Need API key),Commas in fields,,,no issues,2.0.0 ,example-sharepoint-sftp-key-subpipeline,5,Y, 
+Tyrell Careers (Student Services) script update needed,ready for testing/API,L,1.0.1,no issues,,,,,
+Cyberdyne Quarterly ( need to update script to latest extract),missing data ,L,0.0.10,no issues, ,,,,
+Soylent Upload - API ,need vendor ok to test,,,,1.0.0 EX-SOYLENT-SP-API,,,,
+Oscorp Time Clock,shu Testing,,,,1.0.1 EX-OSCORP-SP-SFTP,,,,
+Massive Awards,provided scripts,,,,,,,,
+Vandelay Budget( Pat to provide info, 11 pipelines but 8 scripts),Waiting on finance division to assist,,,,,,,,
+Gringotts Report,,,,,,,,,

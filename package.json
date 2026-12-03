@@ -1,0 +1,16 @@
+{
+  "name": "integration-tracker",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Desktop tracker for Ellucian Data Connect integration packages",
+  "scripts": {
+    "dev": "tauri dev",
+    "build": "tauri build",
+    "tauri": "tauri",
+    "test": "cargo test --manifest-path src-tauri/Cargo.toml",
+    "bump": "node scripts/bump-version.mjs"
+  },
+  "devDependencies": {
+    "@tauri-apps/cli": "^2.13.0"
+  }
+}
