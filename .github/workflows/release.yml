@@ -45,11 +45,25 @@ jobs:
 
       - run: npm test
 
+      # The signing key is one line of base64. Pasting it into the GitHub
+      # secret often adds a trailing newline, which makes the build fail with
+      # "failed to decode base64 key: Invalid symbol 10". Strip whitespace here.
+      - name: Load update signing key
+        shell: bash
+        env:
+          RAW_KEY: ${{ secrets.TAURI_SIGNING_PRIVATE_KEY }}
+        run: |
+          if [ -z "$RAW_KEY" ]; then
+            echo "::error::The TAURI_SIGNING_PRIVATE_KEY secret is missing. See docs/SHIPPING.md step 2."
+            exit 1
+          fi
+          echo "TAURI_SIGNING_PRIVATE_KEY=$(printf '%s' "$RAW_KEY" | tr -d ' \r\n\t')" >> "$GITHUB_ENV"
+
       - uses: tauri-apps/tauri-action@v0
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           # Signs the update files so the app only installs updates you built.
-          TAURI_SIGNING_PRIVATE_KEY: ${{ secrets.TAURI_SIGNING_PRIVATE_KEY }}
+          # TAURI_SIGNING_PRIVATE_KEY is set by the step above.
           TAURI_SIGNING_PRIVATE_KEY_PASSWORD: ${{ secrets.TAURI_SIGNING_PRIVATE_KEY_PASSWORD }}
           # Optional: Apple notarization, see docs/SHIPPING.md.
           # APPLE_CERTIFICATE: ${{ secrets.APPLE_CERTIFICATE }}
